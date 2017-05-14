@@ -1,1 +1,1 @@
-[https://github.com/RakeshChouhan/TodoApp/blob/master/index.html](index )Welcome to the TodoApp wiki!
+[index](https://github.com/RakeshChouhan/TodoApp/blob/master/index.html)Welcome to the TodoApp wiki!
